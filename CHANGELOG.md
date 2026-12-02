@@ -2,6 +2,11 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.5 (2026-12-02)
+- Boss lose: fixed the real cause of the "jump". An older rule hid Red and the dragon while the lose animation started, so the run was happening invisibly and she only appeared at the dragon. Red now visibly runs across with her run frames, with the dragon standing in place, then the fall plays as before. The v0.3.4 slower run is kept.
+- Only the boss lose run-in changed. No other cards, banners or buttons touched.
+- Needs commit: yes.
+
 ## v0.3.4 (2026-12-02)
 - Boss lose: Red's run toward the dragon is slower (about 1.1s instead of 0.6s) so the running frames are visible before she falls. Uses the existing run frames, no new art.
 - If it still looks like a jump on your phone, the live site may be on an older version. Turn on dev mode (add ?dev to the link) and check the version label in the corner.
