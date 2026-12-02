@@ -2,6 +2,13 @@
 
 Newest first. Needs commit = yes means test it, then commit and push.
 
+## 2026-12-02 (4)
+- Win and lose cards (normal and boss) are now full size and wider. They were shrunk to about 80%; they now fill the phone width.
+- Cards start higher on the screen, so there is more room for the "Say it" and "What each word means" text.
+- Larger text on the cards. The word list scrolls inside the card if it is long.
+- Try again / Run / Play again / Next list buttons are bigger (about 135 x 33, up from about 93 x 23).
+- Needs commit: yes, after you check the cards on your phone.
+
 ## 2026-12-02 (3)
 - Boss win: new 8-frame win animation (Red strikes, dragon reels and falls, dizzy stars, Red cheers). No crown on the dragon. Red walks up and the animation plays on the real dragon position.
 - Needs commit: yes, after you test Boss win on your phone.
@@ -19,5 +26,6 @@ Newest first. Needs commit = yes means test it, then commit and push.
 ## Still open
 - Win-screen stars and trophies spacing
 - Normal lose phrases should be 4+ words in the test file
-- Layout fixes: card readability, scrolling, round return button, Boss Part 3 icons and buttons
+- Layout fixes: round gold-rimmed return button, Boss Part 3 icons and buttons
+- "Next part" button on the normal lose card is a different size from Try again
 - Compare order and Close buttons (made in code)
