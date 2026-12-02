@@ -2,6 +2,13 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.3 (2026-12-02)
+- Perfect run card: stars now have a clear gap below the "PERFECT RUN!" banner (they were touching it). Normal win ("YOU MADE IT!") already had space.
+- Checked, no change needed: trophies do not touch Compare order; the "What was this list for?" screen stays hidden until its layout settles, so it does not visibly shift; the boss lose card is invisible while it sizes itself and then fades in, so no flicker; the round back button stays visible at the top of every result screen.
+- Checked at part 3 (Play again, Fight the boss, Skip boss): all on clean rows, no thin vertical graphic.
+- Known: on part 1 and 2 cards, "Next part" is a bigger button than "Play again". It uses different art, so matching it needs new button art.
+- Needs commit: yes.
+
 ## v0.3.2 (2026-12-02)
 - Dev mode now runs at real speed by default, so you see the animations as players do. Taps are paced about like a person (about 1 second each).
 - Speed buttons: Real speed (default), Slow-mo (the old "Normal speed", which actually slowed animations to 60%) and Fast speed.
@@ -39,8 +46,5 @@ Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit 
 - Game now saves as one standalone HTML file (no artifact).
 
 ## Still open
-- Win-screen stars and trophies spacing
-- Normal lose phrases should be 4+ words in the test file
-- Layout fixes: round gold-rimmed return button, Boss Part 3 icons and buttons
-- "Next part" button on the normal lose card is a different size from Try again
-- Compare order and Close buttons (made in code)
+- "Next part" and "Skip boss" buttons use different art from Play again / Next list (needs new matching button art)
+- Not tested on a real iPhone: card sizes, animations, dev mode

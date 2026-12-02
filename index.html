@@ -27965,7 +27965,8 @@ try{var ez="cubic-bezier(.4,0,.25,1)",rx=run.querySelector(".rdx");if(dist>=6&&r
 el=document.createElement("span");el.className="bwl";el.setAttribute("role","img");el.setAttribute("aria-label","The dragon is slain");t.appendChild(el);clearTimeout(t.__bwT);t.__bwT=setTimeout(function(){if(t.classList.contains("won"))t.classList.add("bwgo")},dur+40)}else if(!on&&el){el.remove();c.remove("bwgo");clearTimeout(t.__bwT)}}
 new MutationObserver(function(rs){rs.forEach(function(r){var t=r.target;if(t.classList&&t.classList.contains("ordtrack"))sync(t)})}).observe(document.body,{attributes:true,attributeFilter:["class"],subtree:true});
 })();</script>
-<style id="rcbtnFix">html body .ordwin.rcres .ordbtns:not(#z):not(#z):not(#z):not(#z){display:flex !important;flex-wrap:nowrap !important;justify-content:center !important;align-items:center !important;gap:8px !important;width:calc(100% + 76px) !important;margin-left:-38px !important;margin-right:-38px !important}
+<style id="rcbtnFix">html body .ordwin.rcr-perf_n .ordstarrow:not(#z):not(#z):not(#z):not(#z){margin-top:10px !important}
+html body .ordwin.rcres .ordbtns:not(#z):not(#z):not(#z):not(#z){display:flex !important;flex-wrap:nowrap !important;justify-content:center !important;align-items:center !important;gap:8px !important;width:calc(100% + 76px) !important;margin-left:-38px !important;margin-right:-38px !important}
 html body .ordwin.rcres .ordbtns button:not(.rcskipb):not(.rccmpb):not(#z):not(#z):not(#z){width:150px !important;min-width:0 !important;height:40px !important;min-height:40px !important;max-height:none !important;flex:none !important;aspect-ratio:auto !important;background-size:100% 100% !important}
 html body .ordwin.rcres .ordsay:not(#z):not(#z):not(#z),html body .ordwin.rcres .ordsay .ordpart:not(#z):not(#z):not(#z){font-size:17px !important;line-height:1.3 !important}
 html body .ordwin.rcres .uxmeans:not(#z):not(#z):not(#z),html body .ordwin.rcres .uxmeans li:not(#z):not(#z):not(#z){font-size:14px !important;line-height:1.35 !important}
@@ -28315,7 +28316,7 @@ function pause(card){if(card.__paused)return;card.__paused=true;card.__pauseAt=D
  mk('ghost','Run',function(){card.__paused=false;ov.remove();var d=card.querySelector('.rcdoorbtn');if(d)d.click()});
  box.appendChild(bt);ov.appendChild(box);card.appendChild(ov)}
 function fix(){document.querySelectorAll('.ordgame.rcnight').forEach(function(c){var q=c.querySelector('.rctop .qmark');if(q&&!q.__p){var n=q.cloneNode(true);n.__p=1;n.setAttribute('aria-label','Pause');n.addEventListener('click',function(e){e.preventDefault();pause(c)});q.replaceWith(n)}});hubIcon()}
-var q=0;new MutationObserver(function(){if(q)return;q=requestAnimationFrame(function(){q=0;fix()})}).observe(document.body,{childList:true,subtree:true});fix()})();</script><script>window.RWH_VERSION="0.3.2"</script>
+var q=0;new MutationObserver(function(){if(q)return;q=requestAnimationFrame(function(){q=0;fix()})}).observe(document.body,{childList:true,subtree:true});fix()})();</script><script>window.RWH_VERSION="0.3.3"</script>
 <script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){var vb=document.createElement("div");vb.textContent="v"+window.RWH_VERSION;vb.style.cssText="position:fixed;left:6px;bottom:4px;z-index:99999;font:700 11px system-ui;color:#ffe9a8;background:#2a0b3a;opacity:.8;padding:2px 6px;border-radius:8px;pointer-events:none";document.body.appendChild(vb);(function(){
 function steps(){var nm=((document.querySelector('.uxname')||{}).textContent||'').toLowerCase(),best=null;
  for(var i=0;i<window.ORDERS.length;i++){var o=window.ORDERS[i];if(nm.indexOf(window.rcClean(o.name).toLowerCase())===0&&(!best||o.name.length>best.name.length))best=o}
