@@ -2,6 +2,11 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.2 (2026-12-02)
+- Dev mode now runs at real speed by default, so you see the animations as players do. Taps are paced about like a person (about 1 second each).
+- Speed buttons: Real speed (default), Slow-mo (the old "Normal speed", which actually slowed animations to 60%) and Fast speed.
+- Needs commit: yes.
+
 ## v0.3.1 (2026-12-02)
 - Dev mode buttons now match what you asked for: Normal: Perfect win, Normal: Win (1-2 mistakes), Normal: Loss, Boss: Win, Boss: Win (1-2 mistakes), Boss: Loss. Each plays itself to the result card.
 - Needs commit: yes.
