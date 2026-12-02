@@ -1,0 +1,23 @@
+# Red's Way Home: Changelog
+
+Newest first. Needs commit = yes means test it, then commit and push.
+
+## 2026-12-02 (3)
+- Boss win: new 8-frame win animation (Red strikes, dragon reels and falls, dizzy stars, Red cheers). No crown on the dragon. Red walks up and the animation plays on the real dragon position.
+- Needs commit: yes, after you test Boss win on your phone.
+
+## 2026-12-02 (2)
+- Boss lose: Red now glides smoothly toward the dragon after "Oops!" instead of skipping or snapping. Then the new 8-frame lose animation plays.
+- Both characters stay visible during the glide.
+- Needs commit: yes, after you test Boss lose on your phone.
+
+## 2026-12-02 (1)
+- Normal lose: new 10-frame lose animation, no screen zoom.
+- Removed the jump between running, drawing and falling poses.
+- Game now saves as one standalone HTML file (no artifact).
+
+## Still open
+- Win-screen stars and trophies spacing
+- Normal lose phrases should be 4+ words in the test file
+- Layout fixes: card readability, scrolling, round return button, Boss Part 3 icons and buttons
+- Compare order and Close buttons (made in code)
