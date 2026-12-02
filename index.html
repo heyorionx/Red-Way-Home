@@ -28315,7 +28315,8 @@ function pause(card){if(card.__paused)return;card.__paused=true;card.__pauseAt=D
  mk('ghost','Run',function(){card.__paused=false;ov.remove();var d=card.querySelector('.rcdoorbtn');if(d)d.click()});
  box.appendChild(bt);ov.appendChild(box);card.appendChild(ov)}
 function fix(){document.querySelectorAll('.ordgame.rcnight').forEach(function(c){var q=c.querySelector('.rctop .qmark');if(q&&!q.__p){var n=q.cloneNode(true);n.__p=1;n.setAttribute('aria-label','Pause');n.addEventListener('click',function(e){e.preventDefault();pause(c)});q.replaceWith(n)}});hubIcon()}
-var q=0;new MutationObserver(function(){if(q)return;q=requestAnimationFrame(function(){q=0;fix()})}).observe(document.body,{childList:true,subtree:true});fix()})();</script><script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){(function(){
+var q=0;new MutationObserver(function(){if(q)return;q=requestAnimationFrame(function(){q=0;fix()})}).observe(document.body,{childList:true,subtree:true});fix()})();</script><script>window.RWH_VERSION="0.3.0"</script>
+<script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){var vb=document.createElement("div");vb.textContent="v"+window.RWH_VERSION;vb.style.cssText="position:fixed;left:6px;bottom:4px;z-index:99999;font:700 11px system-ui;color:#ffe9a8;background:#2a0b3a;opacity:.8;padding:2px 6px;border-radius:8px;pointer-events:none";document.body.appendChild(vb);(function(){
 function steps(){var nm=((document.querySelector('.uxname')||{}).textContent||'').toLowerCase(),best=null;
  for(var i=0;i<window.ORDERS.length;i++){var o=window.ORDERS[i];if(nm.indexOf(window.rcClean(o.name).toLowerCase())===0&&(!best||o.name.length>best.name.length))best=o}
  if(!best)return[];var hd=(document.querySelector('.uxhead')||{}).textContent||'';var m=/part (\d) of (\d)/i.exec(hd);

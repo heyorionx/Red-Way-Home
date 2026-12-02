@@ -1,29 +1,30 @@
 # Red's Way Home: Changelog
 
-Newest first. Needs commit = yes means test it, then commit and push.
+Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
-## 2026-12-02 (5)
+## v0.3.0 (2026-12-02)
+- Adds a version label (bottom left in dev mode).
 - Dev mode on the live game. Open the link with `?dev` on the end (example: `https://heyorionx.github.io/Red-Way-Home/?dev`) to show the "Tests" tab. It has buttons that play a full run by themselves: Normal perfect, Normal win, Normal lose, Boss perfect, Boss lose, plus Reset and speed.
 - The normal link has no test tab.
 - Needs commit: yes.
 
-## 2026-12-02 (4)
+## v0.2.0 (2026-12-02)
 - Win and lose cards (normal and boss) are now full size and wider. They were shrunk to about 80%; they now fill the phone width.
 - Cards start higher on the screen, so there is more room for the "Say it" and "What each word means" text.
 - Larger text on the cards. The word list scrolls inside the card if it is long.
 - Try again / Run / Play again / Next list buttons are bigger (about 135 x 33, up from about 93 x 23).
 - Needs commit: yes, after you check the cards on your phone.
 
-## 2026-12-02 (3)
+## v0.1.1 (2026-12-02): boss win
 - Boss win: new 8-frame win animation (Red strikes, dragon reels and falls, dizzy stars, Red cheers). No crown on the dragon. Red walks up and the animation plays on the real dragon position.
 - Needs commit: yes, after you test Boss win on your phone.
 
-## 2026-12-02 (2)
+## v0.1.0 (2026-12-02): boss lose
 - Boss lose: Red now glides smoothly toward the dragon after "Oops!" instead of skipping or snapping. Then the new 8-frame lose animation plays.
 - Both characters stay visible during the glide.
 - Needs commit: yes, after you test Boss lose on your phone.
 
-## 2026-12-02 (1)
+## v0.0.1 (2026-12-02): normal lose
 - Normal lose: new 10-frame lose animation, no screen zoom.
 - Removed the jump between running, drawing and falling poses.
 - Game now saves as one standalone HTML file (no artifact).
