@@ -2,6 +2,11 @@
 
 Newest first. Needs commit = yes means test it, then commit and push.
 
+## 2026-12-02 (5)
+- Dev mode on the live game. Open the link with `?dev` on the end (example: `https://heyorionx.github.io/Red-Way-Home/?dev`) to show the "Tests" tab. It has buttons that play a full run by themselves: Normal perfect, Normal win, Normal lose, Boss perfect, Boss lose, plus Reset and speed.
+- The normal link has no test tab.
+- Needs commit: yes.
+
 ## 2026-12-02 (4)
 - Win and lose cards (normal and boss) are now full size and wider. They were shrunk to about 80%; they now fill the phone width.
 - Cards start higher on the screen, so there is more room for the "Say it" and "What each word means" text.
