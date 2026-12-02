@@ -2,6 +2,11 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.4 (2026-12-02)
+- Boss lose: Red's run toward the dragon is slower (about 1.1s instead of 0.6s) so the running frames are visible before she falls. Uses the existing run frames, no new art.
+- If it still looks like a jump on your phone, the live site may be on an older version. Turn on dev mode (add ?dev to the link) and check the version label in the corner.
+- Needs commit: yes.
+
 ## v0.3.3 (2026-12-02)
 - Perfect run card: stars now have a clear gap below the "PERFECT RUN!" banner (they were touching it). Normal win ("YOU MADE IT!") already had space.
 - Checked, no change needed: trophies do not touch Compare order; the "What was this list for?" screen stays hidden until its layout settles, so it does not visibly shift; the boss lose card is invisible while it sizes itself and then fades in, so no flicker; the round back button stays visible at the top of every result screen.
