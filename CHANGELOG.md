@@ -2,6 +2,10 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.1 (2026-12-02)
+- Dev mode buttons now match what you asked for: Normal: Perfect win, Normal: Win (1-2 mistakes), Normal: Loss, Boss: Win, Boss: Win (1-2 mistakes), Boss: Loss. Each plays itself to the result card.
+- Needs commit: yes.
+
 ## v0.3.0 (2026-12-02)
 - Adds a version label (bottom left in dev mode).
 - Dev mode on the live game. Open the link with `?dev` on the end (example: `https://heyorionx.github.io/Red-Way-Home/?dev`) to show the "Tests" tab. It has buttons that play a full run by themselves: Normal perfect, Normal win, Normal lose, Boss perfect, Boss lose, plus Reset and speed.
