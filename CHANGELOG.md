@@ -2,6 +2,13 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.9 (2026-12-02)
+- Answer cards (phones): cards with 2-4 lines of text are shorter (about 15px less padding top and bottom, tighter line spacing), so a 3-line card is about 71-86px instead of 82-96px and 5-6 card lists fit more rows. Minimum card height 58px, gaps unchanged. The card area scrolls with a soft fade at the bottom and snaps to whole cards, so no card is left half cut off while scrolling. Works the same on iPhone and Android (plain CSS).
+- Top icons (Back, How to play, Settings, Sound): moved down about 10px from the top edge on phones (6px on screens under 640px tall).
+- Power-ups vs YOUR ORDER: about 10px more space between the power-up badges and the first rows of the list.
+- Not changed: stage shape and size, win card, quiz feedback, cutscene, HUD fade, 4-word lose phrase.
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
+
 ## v0.3.8 (2026-12-02)
 - Win cards (PERFECT RUN! / YOU MADE IT!): "What each word means" no longer sits in a small box that scrolls inside itself. The card now scales a little smaller on phones (down to about 0.64) so every word shows at once. On tight screens (about 390x664) the list uses slightly smaller text and tighter lines, and the gaps around Compare order and Play again are trimmed. Stars, trophy, banner art and the Play again / Next list buttons are unchanged. A very long list (12 words) can still scroll inside its box as a last resort.
 - Answer cards on iPhone (same change as the v0.3.7 entry above, checked again with 3, 5 and 12 step lists): tray keeps at least two full rows of cards.
