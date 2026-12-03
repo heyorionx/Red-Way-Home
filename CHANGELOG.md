@@ -2,6 +2,17 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.6 (2026-12-02)
+- Quiz "What was this list for?": the "Not that one..." and "Yes!..." messages now sit inside the cream panel, above the bottom gold frame and gem, on phone sizes (more room reserved below the four buttons).
+- Win cutscene: Red and Grandma now go into the hug within about a tenth of a second after the quiz closes (any leftover run is sped up). The hug pose fades and eases in instead of snapping, and the win card appears a quarter second later so the hug holds. Wolf pose unchanged (it needs new art to soften).
+- Win card (PERFECT RUN! and YOU MADE IT!): the top HUD text (list name, round, hearts, score) fades behind the card so the top art no longer collides with it. Card position, stars, badges and buttons are untouched.
+- Top bar on the game screen: Settings (gear) added next to How to play and Sound, so the bar matches the main screen (back, how to play, settings, sound). All four fit down to 320 px wide with no overlap with the list title. If a button's art ever fails to paint (for example in a file preview), a plain round fallback button shows instead so it can't vanish.
+- Stage and characters: the scene is now a fixed shape (width x 0.43) on every screen instead of changing height with the browser window, so Red, Grandma and the wolf keep the same relative size and spacing on PC and iPhone. The wolf's lying/tripping offsets (22px, 60px, 8px) now scale with the sprite, so win and lose spacing between Red and the wolf matches at 360, 390 and 430 wide.
+- Play again / Next list / Skip boss: the result card now fades out (about 0.18s) before the next round starts, so it no longer sits on top of GO! and the new list.
+- Stale-build check: the game compares its version with version.json on the server and shows "New version ready, tap to refresh" if the page is old (web only, not local files). version.json is in the repo folder and currently says 0.3.5.
+- Not changed: boss win/lose, normal lose, lose cards, button art, star spacing, quiz feedback.
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
+
 ## v0.3.5 (2026-12-02)
 - Boss lose: fixed the real cause of the "jump". An older rule hid Red and the dragon while the lose animation started, so the run was happening invisibly and she only appeared at the dragon. Red now visibly runs across with her run frames, with the dragon standing in place, then the fall plays as before. The v0.3.4 slower run is kept.
 - Only the boss lose run-in changed. No other cards, banners or buttons touched.
