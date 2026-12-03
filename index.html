@@ -28330,6 +28330,16 @@ function go(){var seen=new WeakMap();
 new MutationObserver(function(ms){ms.forEach(function(m){var t=m.target;if(!t.classList||!t.classList.contains('ordtrack'))return;var c=t.classList,p=seen.get(t)||{};var w=c.contains('won'),w3=c.contains('won3');
 if(!c.contains('drg')){if(w&&!p.w)fast(t);if(w3&&!p.w3)lean(t)};seen.set(t,{w:w,w3:w3})})}).observe(document.body,{subtree:true,attributes:true,attributeFilter:['class']})}
 if(document.body)go();else document.addEventListener('DOMContentLoaded',go)})();</script>
+<style id="rcfit2">
+/* short screens (iPhone Safari): hearts + score sit on the top of the scene instead of taking their own row, so the answer cards get the room */
+html body .ordgame.ordgame.rcfull.tight .ordhud:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){position:relative;z-index:5;margin:0 6px -52px !important;pointer-events:none;background:none !important}
+html body .ordgame.ordgame.rcfull.tight:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){padding-top:8px !important;padding-bottom:8px !important}
+html body .ordgame.ordgame.rcfull.tight .ordtray:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){min-height:128px !important;flex:1 0 128px !important;overflow-y:auto !important;-webkit-overflow-scrolling:touch}
+@media (max-height:720px){
+html body .ordgame.ordgame.rcfull.tight:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){overflow-y:auto !important;overflow-x:hidden !important;-webkit-overflow-scrolling:touch;gap:4px !important}
+html body .ordgame.ordgame.rcfull.tight .uxhead:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){margin-top:-8px !important}
+}
+</style>
 <style id="rcfix2">
 /* 2: stage keeps one shape on every screen (width-based, not viewport-height based) so Red, Grandma and the wolf keep the same relative spacing on PC and iPhone */
 html body .ordgame.ordgame.ordgame.rcfull .uxstage:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){height:auto !important;aspect-ratio:100/43;min-height:0 !important}
@@ -28364,7 +28374,7 @@ try{if(/^https?:/.test(location.protocol)){fetch('version.json?t='+Date.now(),{c
 if(!j||!j.version||j.version===window.RWH_VERSION)return;var d=document.createElement('div');d.className='rcupd';d.textContent='New version '+j.version+' is ready. Tap to refresh.';
 d.onclick=function(){var u=new URL(location.href);u.searchParams.set('v',j.version);location.replace(u.toString())};document.body.appendChild(d)}).catch(function(){})}}catch(e){}
 })();</script>
-<script>window.RWH_VERSION="0.3.6"</script>
+<script>window.RWH_VERSION="0.3.7"</script>
 <script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){var vb=document.createElement("div");vb.textContent="v"+window.RWH_VERSION;vb.style.cssText="position:fixed;left:6px;bottom:4px;z-index:99999;font:700 11px system-ui;color:#ffe9a8;background:#2a0b3a;opacity:.8;padding:2px 6px;border-radius:8px;pointer-events:none";document.body.appendChild(vb);(function(){
 function steps(){var nm=((document.querySelector('.uxname')||{}).textContent||'').toLowerCase(),best=null;
  for(var i=0;i<window.ORDERS.length;i++){var o=window.ORDERS[i];if(nm.indexOf(window.rcClean(o.name).toLowerCase())===0&&(!best||o.name.length>best.name.length))best=o}

@@ -2,6 +2,12 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.7 (2026-12-02)
+- iPhone step cards: on phone-height screens the hearts and score now sit on top of the scene (they had their own row), the gap under the top bar is trimmed, and the answer tray is guaranteed room for two full rows of cards (60px tall, 5px gaps). At 390x664 (iPhone Safari with bars) you now see 4 full cards plus the hint and Skip/Next bar.
+- On very short screens (under about 720px tall) the game screen scrolls up and down a little instead of squeezing the cards. The tray itself still scrolls for long lists.
+- Kept: stage shape (width x 0.43), top-bar icons, quiz feedback, win cutscene and cards, HUD fade, lose phrase rule, all other screens.
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
+
 ## v0.3.6 (2026-12-02)
 - Quiz "What was this list for?": the "Not that one..." and "Yes!..." messages now sit inside the cream panel, above the bottom gold frame and gem, on phone sizes (more room reserved below the four buttons).
 - Win cutscene: Red and Grandma now go into the hug within about a tenth of a second after the quiz closes (any leftover run is sped up). The hug pose fades and eases in instead of snapping, and the win card appears a quarter second later so the hug holds. Wolf pose unchanged (it needs new art to soften).
