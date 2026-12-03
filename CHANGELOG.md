@@ -2,6 +2,12 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.8 (2026-12-02)
+- Win cards (PERFECT RUN! / YOU MADE IT!): "What each word means" no longer sits in a small box that scrolls inside itself. The card now scales a little smaller on phones (down to about 0.64) so every word shows at once. On tight screens (about 390x664) the list uses slightly smaller text and tighter lines, and the gaps around Compare order and Play again are trimmed. Stars, trophy, banner art and the Play again / Next list buttons are unchanged. A very long list (12 words) can still scroll inside its box as a last resort.
+- Answer cards on iPhone (same change as the v0.3.7 entry above, checked again with 3, 5 and 12 step lists): tray keeps at least two full rows of cards.
+- Stage height, character spacing, top-bar icons, quiz feedback, cutscene, HUD fade and the 4-word lose phrase are untouched.
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
+
 ## v0.3.7 (2026-12-02)
 - iPhone step cards: on phone-height screens the hearts and score now sit on top of the scene (they had their own row), the gap under the top bar is trimmed, and the answer tray is guaranteed room for two full rows of cards (60px tall, 5px gaps). At 390x664 (iPhone Safari with bars) you now see 4 full cards plus the hint and Skip/Next bar.
 - On very short screens (under about 720px tall) the game screen scrolls up and down a little instead of squeezing the cards. The tray itself still scrolls for long lists.
