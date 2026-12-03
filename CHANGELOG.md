@@ -2,7 +2,7 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
-## Unreleased (after v0.3.11, not pushed yet; version stays 0.3.11 until you push)
+## v0.3.12 (needs commit = yes)
 **Boss Mode win/lose card, navigation art and Part 3 buttons (latest build)**
 - Boss DRAGON WINS / PERFECT RUN cards: buttons are now a centred vertical stack. Run (or the primary continue button) is larger on top, Try again is smaller underneath, with clear space above the bottom claw and gem. Nothing overflows sideways (`<style id="rcboss13">`; it also overrides the old fixed 160px width/min/max on `button[data-rcb]` inside boss result cards).
 - Spacing: Compare order pill, Say it box and WHAT EACH WORD MEANS box keep equal left/right insets and balanced gaps. The card keeps about 14px more bottom margin (`rfit` avail) so the whole card, buttons and claw fit on screen.

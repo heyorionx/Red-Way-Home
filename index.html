@@ -28535,7 +28535,7 @@ try{if(/^https?:/.test(location.protocol)){fetch('version.json?t='+Date.now(),{c
 if(!j||!j.version||j.version===window.RWH_VERSION)return;var d=document.createElement('div');d.className='rcupd';d.textContent='New version '+j.version+' is ready. Tap to refresh.';
 d.onclick=function(){var u=new URL(location.href);u.searchParams.set('v',j.version);location.replace(u.toString())};document.body.appendChild(d);try{var g=document.querySelector('.rchub-go');if(g&&g.offsetParent&&!sessionStorage.getItem('rc_autoref_'+j.version)){sessionStorage.setItem('rc_autoref_'+j.version,'1');d.onclick()}}catch(e){}}).catch(function(){})}}catch(e){}
 })();</script>
-<script>window.RWH_VERSION="0.3.11"</script>
+<script>window.RWH_VERSION="0.3.12"</script>
 <style id="rcverCss">#rcver{position:fixed;right:8px;bottom:max(1px,env(safe-area-inset-bottom));z-index:99998;font:700 9.5px/12px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff3cf;background:rgba(30,16,8,.55);padding:0 5px;border-radius:6px;pointer-events:none;letter-spacing:.02em}</style>
 <script>(function(){function m(){if(document.getElementById('rcver')||!document.body)return;var d=document.createElement('div');d.id='rcver';d.textContent='v'+window.RWH_VERSION;document.body.appendChild(d)}if(document.body)m();else document.addEventListener('DOMContentLoaded',m)})();</script>
 <script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){(function(){
