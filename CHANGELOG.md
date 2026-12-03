@@ -2,6 +2,49 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## Unreleased (after v0.3.11, not pushed yet; version stays 0.3.11 until you push)
+**Boss Mode win/lose card, navigation art and Part 3 buttons (latest build)**
+- Boss DRAGON WINS / PERFECT RUN cards: buttons are now a centred vertical stack. Run (or the primary continue button) is larger on top, Try again is smaller underneath, with clear space above the bottom claw and gem. Nothing overflows sideways (`<style id="rcboss13">`; it also overrides the old fixed 160px width/min/max on `button[data-rcb]` inside boss result cards).
+- Spacing: Compare order pill, Say it box and WHAT EACH WORD MEANS box keep equal left/right insets and balanced gaps. The card keeps about 14px more bottom margin (`rfit` avail) so the whole card, buttons and claw fit on screen.
+- The title / progress line behind the dragon (`.uxname`, `.uxmeta`) fades out while a boss result card is open, so the smoke and header art no longer collide with it.
+- Boss top bar uses the new purple back, pause, gear, sound and mute art (`rcnav13`). Old boss navigation backgrounds are replaced.
+- Normal play: Next (list/part) on top and larger, Play again / Try again below (`rcord13`). Win-card button icons changed from the old green arrow to the new play icon (`ib` in the win card, classes `rcnext` / `rcagain`). The `artKey` bypass for `next part | skip boss | skip the boss | skip the boss, next list` stays. The in-play coral Next part / Skip bar (`.uxbarbtns`) is intentionally unchanged.
+- Part 3 Skip the boss now uses the ruby Skip pill art (`--rcskip`, 34px / 28px compact).
+- Crown teal frame: not applied anywhere yet, because I wasn't sure which card it was for.
+
+**Earlier in this unreleased set**
+**Part 3 and boss (added after the first v0.3.12 build)**
+- Normal-play Part 3 win card: row 1 = Fight the boss (your new pill art, centred), row 2 = Try again (orange, left) + Skip the boss (green, right). Clear gaps above and below each row; nothing touches the frame or gem at 440x790, 390x664 and 360x640. Label changed from Play again / Skip boss. Selectors: `.ordbtns.rcb3`, `button.rcfightb` (art as background, aspect kept), `button.rcskipb`, `skp()` in rcn2js, `artKey()` bypass, style `rcboss12`.
+- Collection: Boss tab now uses the purple Boss pill art (`button[data-ar="boss"]`, still only switches tabs, never launches). Dragon trophy replaced with the high-contrast art (RC_DRG d6). The yellow glow is gone from the static and selected card and only shows on hover / keyboard focus.
+- "What was this list for?" now appears only after Part 3 of a 3-part list (Parts 1 and 2 go straight to Next part). Lists with no parts still ask at the end.
+- Stale cache: if the server version.json is newer and you are on the main screen, the game reloads itself once (and still shows the tap-to-refresh bar anywhere else).
+- Boss Level Ahead card scaled to 97%. Boss win/lose cards (DRAGON WINS / PERFECT RUN) now switch to compact spacing sooner, so the card grows from about 280px to about 340px wide at 440x790 with no clipping (art is scaled as one piece, not stretched).
+
+**Win / summary card**
+- New badge / trophy popup ("You earned"): now a small centred card on the body layer (not inside the scaled win card), with only a light dim behind it. It never covers the bottom-right version stamp, does not trap you (tap outside, tap the card, Escape, or it closes by itself after 6 s). Multi-line badge and trophy labels have 14-16px padding and wrap fully.
+- Say it box: no longer covered or clipped; multi-line phrases show every line.
+- Number bubble (2): about 14px more space under the Score row (8px on compact cards where the bubble is smaller).
+- Compact cards (short phones such as 360x640): the 5-6 word list is no longer clipped. Compare order is 36px tall (same proportions), the badge button is 46px, and paddings/margins around Say it and WHAT EACH WORD MEANS are tighter. Gap above the buttons is 12px compact and 18px normal.
+- After the "What was this list for?" quiz: YOUR ORDER no longer comes back, the confetti is gone, and the card shows about 1.4 s sooner (quiz pause 450 to 200 ms, Yes hold 1000 to 520 ms, lock 760 to 380 ms, card delay 1250 to 900 ms). "She made it!" unchanged.
+
+**Buttons (normal play)**
+- Play again / Try again = orange, Next list / Next part / Skip boss = green on every list and card. The coral/salmon pill is gone from win cards. Boss Mode keeps its purple theme (Fight the boss, Try again, Run).
+- On roomy phones the two buttons stack and are larger (about 44px tall). On compact cards they stay side by side.
+- Selectors touched: `.ordwin .ordbtns` (column, gap, margin); `.ordbtns button[data-ar]` (width follows height, so art is not stretched); `button.rcfightb`; `button.artlong:not(.rcfightb):not(.uxmenu):not([data-ar])` (new green pill, 176x44 / 112x30 compact); `.ordwin.rcres.rcmc .ordbtns`; `artKey()` in rcskinjs (win-card "Next part", "Skip boss", "Skip the boss, next list" no longer map to the coral art); `skp()` inline props (no forced wrap/flex); last-part label is now "Skip boss". In-play skip buttons (`.uxbarbtns`) stay coral on purpose (not on the win card).
+
+**Top bar**
+- Gear (Settings) and Sound now always sit on a full round backing, same as Back and How to play. The art is not redrawn. If the art ever fails to paint, the fallback is a round green (gear) or coral (sound) button with a gold ring and the icon.
+
+**Collection / Boss / potions**
+- Only the Badges chip opens the collection. The Star chip no longer navigates and gets no pressed effect.
+- Collection: the Boss button / cards no longer launch Boss Mode (removed "Play this boss"). Boss is played only from the main screen.
+- Hub boss icon and "Start the boss" now use the same blackout fade as Start game.
+- Potion chip popup restored: a centred card with a light dim, fits 360px wide phones, closes with Got it or a tap outside.
+- Boss potions: 2 potions (was 3 in the dev build and the old text), only with 0 wrong taps and a finish under 1:30, once every 24 hours. Rules text, How to play row, basket text and the boss result note all say this.
+
+- Kept: version stamp, 0.43 stage with hearts/score inside, top icon offset, 5-6 card tray, quiz feedback, cutscene, win card art, 4-word lose phrase.
+- Needs commit: yes (index.html, CHANGELOG.md). version.json unchanged.
+
 ## v0.3.11 (2026-12-02)
 - Answer cards on phones: the game now fits all 5-6 cards without a half-cut row. It checks whether the cards fit and tightens in steps only if needed: (1) slightly less card padding and gap, (2) shorter empty answer slots under YOUR ORDER, (3) tighter gaps around the stage and bottom bar, a little less card padding, and narrower card side padding so long text wraps to fewer lines. Taller phones (e.g. 412x780, 440x735) keep roomy cards; at 390x664 a 5-card or 6-card list shows every card. On very short screens (about 360x640 or less) it falls back to a short scroll with the soft fade.
 - Kept: version stamp, top icon offset, power-up spacing, stage 0.43 with hearts/score inside, quiz feedback, cutscene, win card word list, 4-word lose phrase.
