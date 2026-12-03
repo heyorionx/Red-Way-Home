@@ -28349,6 +28349,18 @@ html body .ordgame.ordgame.rcfull.tight .rctop:not(#z):not(#z):not(#z):not(#z):n
 html body .ordgame.ordgame.rcfull.tight .ordtray:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){padding-bottom:14px !important;scroll-snap-type:y proximity;scroll-padding-bottom:14px;-webkit-mask-image:linear-gradient(#000 calc(100% - 12px),transparent);mask-image:linear-gradient(#000 calc(100% - 12px),transparent)}
 html body .ordgame.ordgame.rcfull.tight .ordtray .ordchip:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){scroll-snap-align:start}
 </style>
+<style id="rcfit4">
+html body .ordgame.rcfull:has(.ordtrack.stage.won3:not(.drg)) .uxstrip:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){display:grid !important;opacity:1;animation:rcstripin .5s ease both}
+@keyframes rcstripin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+html body .ordgame.rcfull:has(.ordtrack.stage.wend:not(.drg)) .uxstrip:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){animation:rcstripout .3s ease both}
+@keyframes rcstripout{from{opacity:1}to{opacity:0}}
+
+/* v0.3.10: same top-icon offset on every phone height, more room under the power-ups */
+@media (max-height:640px){
+html body .ordgame.ordgame.rcfull.tight .rctop:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){margin-top:10px !important}
+}
+html body .ordgame.ordgame.rcfull.tight .uxstrip:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){row-gap:16px !important}
+</style>
 <style id="rcfit2">
 /* short screens (iPhone Safari): hearts + score sit on the top of the scene instead of taking their own row, so the answer cards get the room */
 html body .ordgame.ordgame.rcfull.tight .ordhud:not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z):not(#z){position:relative;z-index:5;margin:0 6px -52px !important;pointer-events:none;background:none !important}
@@ -28393,8 +28405,10 @@ try{if(/^https?:/.test(location.protocol)){fetch('version.json?t='+Date.now(),{c
 if(!j||!j.version||j.version===window.RWH_VERSION)return;var d=document.createElement('div');d.className='rcupd';d.textContent='New version '+j.version+' is ready. Tap to refresh.';
 d.onclick=function(){var u=new URL(location.href);u.searchParams.set('v',j.version);location.replace(u.toString())};document.body.appendChild(d)}).catch(function(){})}}catch(e){}
 })();</script>
-<script>window.RWH_VERSION="0.3.9"</script>
-<script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){var vb=document.createElement("div");vb.textContent="v"+window.RWH_VERSION;vb.style.cssText="position:fixed;left:6px;bottom:4px;z-index:99999;font:700 11px system-ui;color:#ffe9a8;background:#2a0b3a;opacity:.8;padding:2px 6px;border-radius:8px;pointer-events:none";document.body.appendChild(vb);(function(){
+<script>window.RWH_VERSION="0.3.10"</script>
+<style id="rcverCss">#rcver{position:fixed;right:8px;bottom:max(1px,env(safe-area-inset-bottom));z-index:99998;font:700 9.5px/12px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff3cf;background:rgba(30,16,8,.55);padding:0 5px;border-radius:6px;pointer-events:none;letter-spacing:.02em}</style>
+<script>(function(){function m(){if(document.getElementById('rcver')||!document.body)return;var d=document.createElement('div');d.id='rcver';d.textContent='v'+window.RWH_VERSION;document.body.appendChild(d)}if(document.body)m();else document.addEventListener('DOMContentLoaded',m)})();</script>
+<script id="dbg">if(/[?&]dev(=|&|$)/.test(location.search)){(function(){
 function steps(){var nm=((document.querySelector('.uxname')||{}).textContent||'').toLowerCase(),best=null;
  for(var i=0;i<window.ORDERS.length;i++){var o=window.ORDERS[i];if(nm.indexOf(window.rcClean(o.name).toLowerCase())===0&&(!best||o.name.length>best.name.length))best=o}
  if(!best)return[];var hd=(document.querySelector('.uxhead')||{}).textContent||'';var m=/part (\d) of (\d)/i.exec(hd);

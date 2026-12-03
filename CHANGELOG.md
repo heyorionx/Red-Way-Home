@@ -2,6 +2,14 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
+## v0.3.10 (2026-12-02)
+- Top icons: same 10-12px offset from the top edge on the main screen, while playing, and on win/lose cards, on every phone height (short screens no longer get a smaller offset).
+- Power-ups vs YOUR ORDER: space under the power-up badges raised to 16px (was 10px in v0.3.9), so they clear the first slot rows.
+- "She made it!" cutscene: the finished YOUR ORDER list now stays visible under the stage while Red hugs Grandma (fades in), instead of a tall empty forest. It fades out as the PERFECT RUN! / YOU MADE IT! card appears. Stage, hug timing and card position unchanged (boss win unchanged).
+- Version stamp: small "v0.3.10" label in the bottom-right corner on every screen (no ?dev needed), above the safe area, not clickable. The old dev-only bottom-left label was removed so there is one stamp.
+- Checked: win card word list shows all items at 390x664, 6-card lists, quiz feedback, HUD fade and lose phrase untouched.
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
+
 ## v0.3.9 (2026-12-02)
 - Answer cards (phones): cards with 2-4 lines of text are shorter (about 15px less padding top and bottom, tighter line spacing), so a 3-line card is about 71-86px instead of 82-96px and 5-6 card lists fit more rows. Minimum card height 58px, gaps unchanged. The card area scrolls with a soft fade at the bottom and snaps to whole cards, so no card is left half cut off while scrolling. Works the same on iPhone and Android (plain CSS).
 - Top icons (Back, How to play, Settings, Sound): moved down about 10px from the top edge on phones (6px on screens under 640px tall).
