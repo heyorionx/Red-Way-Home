@@ -2,10 +2,10 @@
 
 Newest first. Version shows at the bottom left in dev mode (?dev). Needs commit = yes means test it, then commit and push.
 
-## Unreleased (testing, version label still 0.3.10, no bump)
+## v0.3.11 (2026-12-02)
 - Answer cards on phones: the game now fits all 5-6 cards without a half-cut row. It checks whether the cards fit and tightens in steps only if needed: (1) slightly less card padding and gap, (2) shorter empty answer slots under YOUR ORDER, (3) tighter gaps around the stage and bottom bar, a little less card padding, and narrower card side padding so long text wraps to fewer lines. Taller phones (e.g. 412x780, 440x735) keep roomy cards; at 390x664 a 5-card or 6-card list shows every card. On very short screens (about 360x640 or less) it falls back to a short scroll with the soft fade.
 - Kept: version stamp, top icon offset, power-up spacing, stage 0.43 with hearts/score inside, quiz feedback, cutscene, win card word list, 4-word lose phrase.
-- Needs commit: yes, after you test (index.html, CHANGELOG.md).
+- Needs commit: yes (index.html, CHANGELOG.md, version.json).
 
 ## v0.3.10 (2026-12-02)
 - Top icons: same 10-12px offset from the top edge on the main screen, while playing, and on win/lose cards, on every phone height (short screens no longer get a smaller offset).
